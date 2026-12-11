@@ -1,13 +1,34 @@
-# Lista de tareas en consola — primer ejercicio de Git
+<div align="center">
+
+<a href="https://eidan210.github.io/portafolio-junior/">
+  <img src="docs/assets/banner.svg" alt="Lista de tareas" width="100%"/>
+</a>
+
+<br/>
+
+![Python](https://img.shields.io/badge/Python-3-B23C17?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-primer_commit-B23C17?style=for-the-badge&logo=git&logoColor=white)
+![Sin dependencias](https://img.shields.io/badge/dependencias-ninguna-B23C17?style=for-the-badge)
+
+**Lista de tareas en consola con Python.**<br/>
+El código base con el que hice mi primer commit.
+
+[El problema](#el-problema) ·
+[Tecnologías](#tecnologías) ·
+[Funciones clave](#funciones-clave) ·
+[Evidencias](#evidencias) ·
+[Instalación y uso](#instalación-y-uso) ·
+[Aprendizajes](#aprendizajes)
+
+</div>
+
+---
+
+## Sobre el proyecto
 
 Programa de consola en **Python** para gestionar una lista de tareas (agregar, editar y eliminar) con un menú interactivo. Es el código base de mi primer ejercicio de **Git y GitHub**: crear el repositorio, hacer el primer commit y subirlo.
 
 La evolución de este mismo código (refactor a funciones y a módulos, cada uno en su rama) está en [`ejercicios-git-`](https://github.com/Eidan210/ejercicios-git-).
-
-![Python](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-primer_commit-F05032?style=flat-square&logo=git&logoColor=white)
-![Sin dependencias](https://img.shields.io/badge/dependencias-ninguna-2E7D32?style=flat-square)
-![Último commit](https://img.shields.io/github/last-commit/Eidan210/ejercicio-git?style=flat-square&label=último%20commit)
 
 ![Ejecución de la lista de tareas en la terminal](docs/consola.webp)
 
@@ -68,6 +89,7 @@ python codigo_base.py
 - **Estructurar un programa de consola** con un bucle de menú y operaciones sobre listas.
 - **Leer mi propio código con ojo crítico:** detectar condiciones que nunca se cumplen y entradas que rompen el programa.
 
----
-
-Desarrollado por **Eidan Alexander Carreño** ([@Eidan210](https://github.com/Eidan210)).
+<div align="center">
+<br/>
+<sub>Desarrollado por <b>Eidan Alexander Carreño</b> (<a href="https://github.com/Eidan210">@Eidan210</a>) · <a href="https://eidan210.github.io/portafolio-junior/">Ver mi portafolio</a></sub>
+</div>
