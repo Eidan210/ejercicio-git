@@ -32,6 +32,8 @@ La evolución de este mismo código (refactor a funciones y a módulos, cada uno
 
 ![Ejecución de la lista de tareas en la terminal](docs/consola.webp)
 
+<img src="docs/assets/flow.svg" alt="Crear el repositorio, hacer el primer commit y subirlo a GitHub" width="100%"/>
+
 ## El problema
 
 Antes de trabajar con ramas y pull requests hace falta dominar lo básico: versionar un programa propio, escribir un commit con un mensaje que explique el cambio y publicarlo en GitHub. Una lista de tareas en consola es un proyecto lo bastante pequeño para centrarse en ese flujo.
@@ -45,10 +47,17 @@ Antes de trabajar con ramas y pull requests hace falta dominar lo básico: versi
 
 ## Funciones clave
 
+<img src="docs/assets/features.svg" alt="Menú, agregar, editar y eliminar tareas" width="100%"/>
+
+<details>
+<summary><b>Ver todas las funciones</b></summary>
+
 - **Menú interactivo** con 4 opciones que se repite hasta elegir *salir*.
 - **Agregar tareas** normalizadas con mayúscula inicial, con la opción de seguir agregando.
 - **Editar una tarea** buscándola por su texto y reemplazándola en su posición.
 - **Eliminar una tarea**, comprobando antes que existe y avisando si no se encuentra.
+
+</details>
 
 ## Evidencias
 
